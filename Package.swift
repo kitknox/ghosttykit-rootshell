@@ -11,13 +11,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GhosttyKitAppStore",
-            url: "https://github.com/kitknox/ghosttykit-rootshell/releases/download/v0.2.42/GhosttyKitAppStore.xcframework.zip",
-            checksum: "facc51aa113d1631676a0b0e8c0a3e17fbaccaafc06a789fc153fc0c2800b73f"
+            url: "https://github.com/kitknox/ghosttykit-rootshell/releases/download/v0.2.43/GhosttyKitAppStore.xcframework.zip",
+            checksum: "6d9c97968ceadb40be028540f0eedabfadaa110d70587eaf2440270a01ac2d3e"
         ),
         .binaryTarget(
             name: "GhosttyKitStandalone",
-            url: "https://github.com/kitknox/ghosttykit-rootshell/releases/download/v0.2.42/GhosttyKitStandalone.xcframework.zip",
-            checksum: "f3dc59eca12169f25e19642037487006917152d16fae56fbd4bebf85f69e3ea1"
+            url: "https://github.com/kitknox/ghosttykit-rootshell/releases/download/v0.2.43/GhosttyKitStandalone.xcframework.zip",
+            checksum: "76db67e9db4d338c58efc186409b577b6799435f47bb13738180c4c970c53f31"
         ),
     ]
 )
